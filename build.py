@@ -441,16 +441,14 @@ def build():
                     continue
                 pages.append({"src": rel, "url": url_for(rel), "meta": meta, "body": body})
 
-    # Empty docs/ but keep the folder itself: deleting and recreating it
-    # makes OneDrive rename it ("docs 2") as a sync conflict.
+    # Files are overwritten in place and folders are never deleted and
+    # recreated: OneDrive treats that as a conflict and renames the folder
+    # ("people 2"), which git would then publish as deleted pages.
+    renamed = [d for d, subs, _ in os.walk(OUT) for x in subs if re.search(r" \d+$", x)]
+    if renamed:
+        sys.exit("OneDrive has renamed folders in docs/ (names ending in ' 2'). Rename them back, then rebuild.")
     os.makedirs(OUT, exist_ok=True)
-    for name in os.listdir(OUT):
-        path = os.path.join(OUT, name)
-        if os.path.isdir(path) and not os.path.islink(path):
-            shutil.rmtree(path)
-        else:
-            os.remove(path)
-    shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
+    shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"), dirs_exist_ok=True)
     static = os.path.join(ROOT, "static")
     if os.path.isdir(static):
         shutil.copytree(static, OUT, dirs_exist_ok=True)
@@ -474,6 +472,20 @@ def build():
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>'
     )
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {site_url}/sitemap.xml\n")
+
+    # Remove files left over from pages or images that no longer exist.
+    keep = {os.path.join(OUT, ".nojekyll"), os.path.join(OUT, "404.html"),
+            os.path.join(OUT, "sitemap.xml"), os.path.join(OUT, "robots.txt")}
+    keep |= {os.path.join(OUT, p["url"].strip("/"), "index.html") for p in pages}
+    for src_root in [os.path.join(ROOT, "assets")] + ([static] if os.path.isdir(static) else []):
+        for d, _, files in os.walk(src_root):
+            rel = os.path.relpath(d, ROOT if src_root.endswith("assets") else src_root)
+            keep |= {os.path.normpath(os.path.join(OUT, rel, f)) for f in files}
+    for d, _, files in os.walk(OUT):
+        for f in files:
+            path = os.path.normpath(os.path.join(d, f))
+            if path not in keep and f != ".DS_Store":
+                os.remove(path)
     print(f"Built {len(pages)} pages into docs/")
 
 
