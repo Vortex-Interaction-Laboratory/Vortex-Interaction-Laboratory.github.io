@@ -1,0 +1,44 @@
+# VOILAb website
+
+## About
+
+- **Purpose:** a new website for VOILAb, an independent research group led by Ignazio Maria Viola whose members are affiliated with different institutions (including the University of Edinburgh and the University of Bologna), built as a static site and hosted for free on GitHub Pages.
+- **Starting content:** the School-hosted site at https://eng.ed.ac.uk/voilab (18 pages), copied on 2026-12-04.
+- **Folder layout:**
+  - `content/`: one Markdown file per page (front matter between `---` lines, then text). `content/people/` holds one file per member; `content/research/` holds themes (`kind: theme`) and flagship projects (`kind: project`). (`build.py` still supports dated news in `content/news/`, but the News section was removed on 2026-12-04.)
+  - `templates/base.html`: the shared page frame (header, navigation, footer).
+  - `assets/`: `css/style.css`, `js/site.js` (menu, click-to-load YouTube, publication search), `images/` (people, research, favicon).
+  - `site.json`: site title, address (`site_url`, `base_url`) and navigation menu.
+  - `build.py`: stdlib-only Python build; `python3 build.py` writes the site to `docs/`, `--serve` previews it at http://localhost:8000.
+  - `docs/`: the built site (generated; GitHub Pages serves it from `main` / `docs`). Never edit by hand.
+  - `source/original-site/`: the old site's HTML, text and full-size images, kept for reference.
+  - `README.md`: editing guide for group members.
+- **Conventions:**
+  - British spelling.
+  - Do not use the University crest or logo unless the University's brand rules have been checked.
+  - Videos are YouTube embeds loaded only on click (youtube-nocookie); only short compressed clips would be stored in the site.
+  - Look follows Ignazio's slide templates (Desktop, Template2025*.potx): black/white/greys, "VOILAb" wordmark with the stacked tagline "Vortex Interaction Laboratory", both in Arial bold, at a 60:14 size ratio, thin black rules; pastel accents (blue, sage, lilac, peach, butter). No logo mark. Photos in grids are greyscale, colour on hover.
+  - Fonts are system font stacks (Arial for the wordmark and home title, Helvetica Neue/Arial elsewhere); no external font requests.
+  - VOILAb is presented as an independent group, not as part of, or a joint venture between, any university: no university names on the home page or in the footer; institutions appear only as individual members' affiliations (e.g. Prof. Viola's on Contact and his profile).
+  - The home page title is Arial bold, like the wordmark. Home introduction: fundamental fluid mechanics and its applications to robotics, renewable energy, naval architecture and health (the four application areas covered by the research themes and publications).
+  - The home figure (dandelion diptych) is always shown whole, never cropped or shaded.
+  - The folder is in OneDrive: keep it set to "Always Keep on This Device" and edit from one computer at a time (git and OneDrive sync).
+- **People:** Ignazio Maria Viola (group lead, owner of the site).
+
+## Current state
+
+- **Done (2026-12-04):** 34 pages (home, research overview, 5 themes (aerodynamics, biomechanics, aerosol virus transmission, sail aerodynamics, wind and tidal energy), 2 flagship projects, sail benchmarks, people, 17 profiles, alumni, publications with topic menu and search (81 entries; "COVID Aerodynamics" renamed "Aerosol Virus Transmission"), media (11 videos, 2 images), join us, EDI, contact with Prof. Viola's Edinburgh and Bologna details). Restyled after the slide templates; News removed; presented as an independent group. Members' affiliations (front matter `affiliation:`) confirmed by Ignazio on 2026-12-04. Links checked; previewed on desktop and mobile.
+- **Changes from the old site:** PhD and postdoc pages merged into "Join us"; typos fixed (e.g. "no recruiting", "Morphng", "Mullener", "hubleness"); relevant videos added to research pages; new short headings on the home page ("Learning from the vortices of nature", "Where we are heading", "What we study").
+- **Open, waiting on Ignazio:**
+  - Review the text and design in the preview.
+  - Check two statements kept from the old site: "Wind energy already contributes to more than 50% of the worldwide electrical generation" (wind and tidal page) and the duplicate DOI for Arredondo-Galeana 2023 / Souppez and Viola 2024 (sail page).
+  - Sail benchmarks data files (IMViola-et-2014OE-Geo.igs, Viola-et-al-IJSCT2010.xlsx, two .igs geometries) had no links on the old site: supply them to host or link.
+  - Larger research images for banners, if wanted.
+  - Any Bologna-based members or projects to add (Bologna contact details are in, from Ignazio's University of Bologna page).
+  - The PhD advert "Aerodynamics of small flyers" closes on 16 December 2026: remove or update it on Join us after that date.
+  - Ignazio's University of Bologna page links to "Professor Viola's laboratory at the University of Edinburgh": update that link once the new site is live.
+  - LinkedIn: decide between no feed, hand-picked embedded posts, or a third-party feed widget.
+  - University crests: left off (brand rules); add only if Ignazio confirms both universities allow it.
+  - GitHub: create an account or organisation (suggested name "voilab"); then set `site_url` in `site.json`, and `base_url` if the site is not at the root of its address. Claude pushes only with Ignazio's approval.
+  - Domain: start on the free github.io address; optional voilab.org (about £10–15 a year) or a University subdomain later.
+- **Git:** the folder is not a git repository yet.

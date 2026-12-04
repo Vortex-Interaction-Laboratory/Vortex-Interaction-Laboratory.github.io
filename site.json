@@ -1,0 +1,32 @@
+{
+  "title": "VOILAb",
+  "description": "VOILAb, the Vortex Interaction Laboratory: fundamental fluid mechanics and its applications to robotics, renewable energy, naval architecture and health.",
+  "site_url": "https://vortex-interaction-laboratory.github.io",
+  "base_url": "/",
+  "nav": [
+    {
+      "title": "Research",
+      "url": "/research/"
+    },
+    {
+      "title": "People",
+      "url": "/people/"
+    },
+    {
+      "title": "Publications",
+      "url": "/publications/"
+    },
+    {
+      "title": "Media",
+      "url": "/media/"
+    },
+    {
+      "title": "Join us",
+      "url": "/opportunities/"
+    },
+    {
+      "title": "Contact",
+      "url": "/contact/"
+    }
+  ]
+}

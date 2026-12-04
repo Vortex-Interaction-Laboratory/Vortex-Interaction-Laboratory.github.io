@@ -1,0 +1,26 @@
+# Log
+
+## 2026-12-04
+
+- Started the project. Chose a static site on GitHub Pages; project folder in OneDrive (Edinburgh/Website).
+- Found the current site's 18 VOILAb pages through the School's sitemap. The home page was private, and Ignazio made it public.
+- Saved all 18 pages to `source/original-site/html/` and `text/`, and listed the 31 images in `source/original-site/images.csv` (resized copies of 25 public full-size originals, 13.6 MB in total; not downloaded yet).
+- Created CLAUDE.md and LOG.md.
+- Downloaded the 25 full-size images (13.6 MB) to `source/original-site/images/`, with Ignazio's approval. Most are 720 px wide.
+- Built the first version of the new site: stdlib-only `build.py` (Markdown in `content/` → `docs/`), `templates/base.html`, `assets/css/style.css`, `assets/js/site.js`, `site.json`, `README.md`. 35 pages, 11 YouTube videos, 25 images (converted to JPEG in `assets/images/`).
+- Design: "modern elegant", with serif headings and a sans-serif body, ink/paper/teal palette, full-screen dandelion hero, card grids, portrait grid, searchable publications, click-to-load videos.
+- Decided: merge PhD and postdoc pages into "Join us"; fix obvious typos; keep questionable statements for Ignazio to check (listed in CLAUDE.md).
+- Answered: no need to buy a domain; start on github.io, add voilab.org or a University subdomain later if wanted.
+- Second round of changes: removed the logo mark; restyled after Ignazio's slide templates (black/grey with pastel accents, VOILAb wordmark with stacked serif tagline); added the University of Bologna (home, footer, contact); added a topic menu to Publications; removed the News page and menu entry. Files: `templates/base.html`, `assets/css/style.css`, `assets/js/site.js`, `build.py` (`{{toc}}`), `content/index.md`, `content/contact.md`, `content/publications.md`, `site.json`, `README.md`.
+- Third round: VOILAb now presented as an independent group whose members are affiliated with different institutions; removed university names from the home page (hero, Edinburgh/Bologna panel), footer and site description; contact sections relabelled as Prof. Viola's Edinburgh and Bologna details. Home title set in the templates' bold serif. Files: `content/index.md`, `templates/base.html`, `assets/css/style.css`, `site.json`, `content/contact.md`.
+- Reworded the home page introduction, footer and site description to Ignazio's text: fundamental fluid mechanics and its applications to robotics, energy and naval architecture.
+
+- Wordmark: "VOILAb" and "Vortex Interaction Laboratory" both in Arial bold, sizes in a 60:14 ratio (as Ignazio specified); home title back to Arial bold. File: `assets/css/style.css`.
+- Home figure now shown whole (no crop, no dark shading). Renamed the theme "COVID aerodynamics" to "Aerosol virus transmission" (new address /research/aerosol-virus-transmission/; added a paragraph on current aerosol work from Sergejs Afanasjevs's and Hernán Barrio-Zhang's bios) and the matching publication topic. Application list set to robotics, renewable energy, naval architecture and health.
+- Replaced Prof. Viola's profile text with Ignazio's new version; CV link set to the Dropbox PDF (checked: opens). Join us: added the open PhD "Aerodynamics of small flyers" (closing 16 December 2026, funded, supervisors Viola and Attili) and removed the "not recruiting" notice. Contact: Bologna details from unibo.it (email ignaziomaria.viola@unibo.it; Viale del Risorgimento 2, Bologna; replaces the old "47121 Forlì" address). Files: `content/people/ignazio-maria-viola.md`, `content/opportunities.md`, `content/contact.md`.
+- Contact: Prof. Viola's calendar link moved to a note above both locations, since it covers Edinburgh and Bologna.
+- Contact: calendar note reworded to Ignazio's text (view calendar; email the relevant address to arrange a meeting).
+- People: added an `affiliation` field to every member (shown under the role on the People cards and as a label on each profile). Contact: calendar note now reads "Prof. Viola's calendar can be viewed at this link (linked). To arrange a meeting, email Prof. Viola at his relevant email address below." Files: `build.py`, `assets/css/style.css`, `content/people/*.md`, `content/contact.md`, `README.md`.
+- Ignazio confirmed all members' affiliations as listed.
+- People: Prof. Viola's role shortened to "Professor" (card and profile header; full title stays in his bio).
+- Prof. Viola's profile: separate Edinburgh and Bologna labels, and both email addresses (ed.ac.uk and unibo.it). `email:` now accepts several addresses separated by `;`.
