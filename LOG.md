@@ -41,3 +41,4 @@
 - `site.json`: added `keywords`, `share_image`, `same_as` and `verification`. Ignazio's profile: `same_as` links to Edinburgh Research Explorer, unibo.it and LinkedIn. README: new "Search engines" section.
 - Fixed "honors" → "honours" (Zhang). Published the same day; all 34 pages checked live.
 - OneDrive renamed six `docs/` subfolders ("people 2" etc.) mid-session; a notes commit (7b989a3) therefore published them as deleted, and those pages were offline for a few minutes. Restored (rebuilt and pushed), all 34 pages checked live. `build.py` now overwrites files in place, never deletes folders, removes only leftover files, and stops if it finds renamed folders.
+- Stored the 11 YouTube thumbnails in `assets/images/video/` (168 KB), so video previews show where YouTube is blocked (e.g. mainland China); videos still play from YouTube. Set the GitHub organisation's website field to https://vortex-interaction-laboratory.github.io (was voilab.eng.ed.ac.uk).
