@@ -39,4 +39,4 @@
 
 - `build.py`: every page now has a description (profiles get one from their role, affiliations and first sentence), Open Graph and Twitter tags with an image, schema.org data (ResearchOrganization on home, Person on profiles, WebPage on research pages), `robots.txt`, `lastmod` dates in `sitemap.xml`, `noindex` on the 404 page, and slots for Google, Bing and Baidu verification codes. Videos use a local thumbnail from `assets/images/video/<id>.jpg` when one exists.
 - `site.json`: added `keywords`, `share_image`, `same_as` and `verification`. Ignazio's profile: `same_as` links to Edinburgh Research Explorer, unibo.it and LinkedIn. README: new "Search engines" section.
-- Fixed "honors" → "honours" (Zhang). Not yet published.
+- Fixed "honors" → "honours" (Zhang). Published the same day; all 34 pages checked live.
