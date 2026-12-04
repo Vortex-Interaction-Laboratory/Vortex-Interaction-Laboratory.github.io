@@ -7,7 +7,7 @@ affiliation: University of Edinburgh; University of Bologna
 order: 1
 photo: /assets/images/people/ignazio-maria-viola.jpg
 email: i.m.viola@ed.ac.uk; ignaziomaria.viola@unibo.it
-same_as: https://www.research.ed.ac.uk/en/persons/ignazio-maria-viola; https://www.unibo.it/sitoweb/ignaziomaria.viola/en; https://www.linkedin.com/pub/ignazio-maria-viola/a/3b4/5b6
+same_as: https://www.research.ed.ac.uk/en/persons/ignazio-maria-viola; https://www.unibo.it/sitoweb/ignaziomaria.viola/en; https://www.linkedin.com/in/ignaziomariaviola/; https://orcid.org/0000-0002-3831-8423; https://scholar.google.com/citations?user=FoyU-lEAAAAJ
 ---
 
 Ignazio Maria Viola is Professor of Fluid Mechanics and Bioinspired Engineering at the School of Engineering, University of Edinburgh. He is also Full Professor at the Department of Industrial Engineering, Alma Mater Studiorum – University of Bologna, and Distinguished Visiting Professor at the Department of Energy and Power Engineering and at the School of Aerospace Engineering, Tsinghua University. He is a Fellow of the Society of Naval Architects and Marine Engineers (SNAME) and of the Royal Institution of Naval Architects (RINA).

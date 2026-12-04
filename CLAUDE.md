@@ -27,6 +27,7 @@
 
 ## Current state
 
+- **Standing reminder (asked by Ignazio, 2026-12-04):** every time Claude reads this file, remind Ignazio to register the site with Google Search Console and Bing Webmaster Tools ("HTML tag" method) and to send Claude the verification codes, which go in `verification` in `site.json`. Remove this line once both codes are on the live site.
 - **Done (2026-12-04):** 34 pages (home, research overview, 5 themes (aerodynamics, biomechanics, aerosol virus transmission, sail aerodynamics, wind and tidal energy), 2 flagship projects, sail benchmarks, people, 17 profiles, alumni, publications with topic menu and search (81 entries; "COVID Aerodynamics" renamed "Aerosol Virus Transmission"), media (11 videos, 2 images), join us, EDI, contact with Prof. Viola's Edinburgh and Bologna details). Restyled after the slide templates; News removed; presented as an independent group. Members' affiliations (front matter `affiliation:`) confirmed by Ignazio on 2026-12-04. Links checked; previewed on desktop and mobile.
 - **Changes from the old site:** PhD and postdoc pages merged into "Join us"; typos fixed (e.g. "no recruiting", "Morphng", "Mullener", "hubleness"); relevant videos added to research pages; new short headings on the home page ("Learning from the vortices of nature", "Where we are heading", "What we study").
 - **Open, waiting on Ignazio:**
@@ -36,7 +37,7 @@
   - Larger research images for banners, if wanted.
   - Any Bologna-based members or projects to add (Bologna contact details are in, from Ignazio's University of Bologna page).
   - The PhD advert "Aerodynamics of small flyers" closes on 16 December 2026: remove or update it on Join us after that date.
-  - Ignazio's University of Bologna page links to "Professor Viola's laboratory at the University of Edinburgh": update it to the new site; also consider pointing the old School page (eng.ed.ac.uk/voilab) to it.
+  - Old address voilab.eng.ed.ac.uk (updated 2026-12-04): School staff profile, ORCID, unibo.it (Personal website, Highlights, Research tab in IT and EN), Pure (link, research interests, websites, PhD projects; saved 16:23, public portal refreshes later) and the GitHub organisation README all point to the new site. Still to do: Ignazio's personal GitHub website field (Chrome not signed in to GitHub); members' own sites (ckessler2.github.io, shuji123.github.io, chandanbose.github.io); ask the School web team for 301 redirects from voilab.eng.ed.ac.uk and eng.ed.ac.uk/voilab.
   - Search engines (on-site work published 2026-12-04): Ignazio to register the site with Google Search Console and Bing Webmaster Tools (HTML-tag codes go in `verification` in `site.json`); Baidu needs an account with a Chinese phone number, perhaps via a colleague in China. Ask a colleague in mainland China to check the site loads. Done: the 11 YouTube thumbnails are stored locally (`assets/images/video/`) and the GitHub organisation's website field points to the new site. Optional: a short Chinese-language page, a Bilibili copy of key videos, ORCID/Google Scholar links in profiles (`same_as`), and links to the site from ORCID, Google Scholar, university pages.
   - LinkedIn: decide between no feed, hand-picked embedded posts, or a third-party feed widget.
   - University crests: left off (brand rules); add only if Ignazio confirms both universities allow it.
