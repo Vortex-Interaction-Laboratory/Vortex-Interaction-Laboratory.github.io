@@ -17,7 +17,7 @@
   - British spelling.
   - Do not use the University crest or logo unless the University's brand rules have been checked.
   - Videos are YouTube embeds loaded only on click (youtube-nocookie); only short compressed clips would be stored in the site.
-  - Look follows Ignazio's slide templates (Desktop, Template2025*.potx): black/white/greys, "VOILAb" wordmark with the stacked tagline "Vortex Interaction Laboratory", both in Arial bold, at a 60:14 size ratio, thin black rules; pastel accents (blue, sage, lilac, peach, butter). No logo mark. Photos in grids are greyscale, colour on hover.
+  - Look follows Ignazio's slide templates (Desktop, Template2025*.potx): black/white/greys, "VOILAb" wordmark with the stacked tagline "Vortex Interaction Laboratory", both in Arial bold, at a 60:14 size ratio, thin black rules; pastel accents (blue, sage, lilac, peach, butter). No logo mark. Photos in grids are greyscale, colour on hover (full colour tried on 2026-12-04 and rejected).
   - Fonts are system font stacks (Arial for the wordmark and home title, Helvetica Neue/Arial elsewhere); no external font requests.
   - VOILAb is presented as an independent group, not as part of, or a joint venture between, any university: no university names on the home page or in the footer; institutions appear only as individual members' affiliations (e.g. Prof. Viola's on Contact and his profile).
   - The home page title is Arial bold, like the wordmark. Home introduction: fundamental fluid mechanics and its applications to robotics, renewable energy, naval architecture and health (the four application areas covered by the research themes and publications).
@@ -37,6 +37,7 @@
   - Any Bologna-based members or projects to add (Bologna contact details are in, from Ignazio's University of Bologna page).
   - The PhD advert "Aerodynamics of small flyers" closes on 16 December 2026: remove or update it on Join us after that date.
   - Ignazio's University of Bologna page links to "Professor Viola's laboratory at the University of Edinburgh": update it to the new site; also consider pointing the old School page (eng.ed.ac.uk/voilab) to it.
+  - Search engines (on-site work done 2026-12-04, not yet published): Ignazio to register the site with Google Search Console and Bing Webmaster Tools (HTML-tag codes go in `verification` in `site.json`); Baidu needs an account with a Chinese phone number, perhaps via a colleague in China. Ask a colleague in mainland China to check the site loads. Optional: store the 18 YouTube thumbnails locally (`assets/images/video/`), a short Chinese-language page, a Bilibili copy of key videos, ORCID/Google Scholar links in profiles (`same_as`), and links to the site from ORCID, Google Scholar, university pages and the GitHub organisation (its website field still points to voilab.eng.ed.ac.uk).
   - LinkedIn: decide between no feed, hand-picked embedded posts, or a third-party feed widget.
   - University crests: left off (brand rules); add only if Ignazio confirms both universities allow it.
   - Domain: the site is on the free address https://vortex-interaction-laboratory.github.io/ ("voilab" on GitHub belongs to an unrelated company, voilab.ch). Optional later: voilab.org (about £10–15 a year), set up as a custom domain on the repository.

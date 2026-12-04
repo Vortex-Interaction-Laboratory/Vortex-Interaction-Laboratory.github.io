@@ -1,8 +1,19 @@
 {
   "title": "VOILAb",
   "description": "VOILAb, the Vortex Interaction Laboratory: fundamental fluid mechanics and its applications to robotics, renewable energy, naval architecture and health.",
+  "keywords": "fluid mechanics, vortex dynamics, unsteady aerodynamics, bioinspired engineering, dandelion, flying sensors, drones, tidal energy, wind energy, sail aerodynamics, naval architecture, aerosol virus transmission",
   "site_url": "https://vortex-interaction-laboratory.github.io",
   "base_url": "/",
+  "share_image": "/assets/images/research/dandelion-vortex-ring.jpg",
+  "same_as": [
+    "https://github.com/Vortex-Interaction-Laboratory",
+    "https://twitter.com/VOILAb_UoE"
+  ],
+  "verification": {
+    "google-site-verification": "",
+    "msvalidate.01": "",
+    "baidu-site-verification": ""
+  },
   "nav": [
     {
       "title": "Research",

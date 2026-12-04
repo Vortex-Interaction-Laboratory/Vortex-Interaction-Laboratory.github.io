@@ -9,7 +9,7 @@ photo: /assets/images/people/zhehong-zhang.jpg
 email: zhehong.zhang@ed.ac.uk
 ---
 
-Zhehong "Wilson" Zhang completed his Master of Engineering degree in Aeronautical Engineering at Imperial College London, graduating with first-class honors. He then pursued a PhD in Mechanical Engineering at the University of Bath, where his research focused on the unsteady aerodynamics of gust-wing interactions.
+Zhehong "Wilson" Zhang completed his Master of Engineering degree in Aeronautical Engineering at Imperial College London, graduating with first-class honours. He then pursued a PhD in Mechanical Engineering at the University of Bath, where his research focused on the unsteady aerodynamics of gust-wing interactions.
 
 He introduced innovative flow control strategies to enhance lift performance and mitigate post-stall effects. After completing his PhD, Wilson worked as a Fluid Dynamics Engineer at Dyson, where he expanded his expertise in engineering applications and built valuable industrial connections.
 

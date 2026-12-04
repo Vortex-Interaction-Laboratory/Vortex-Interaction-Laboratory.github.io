@@ -31,3 +31,12 @@
 - `site.json`: `site_url` set to the new address. Added `.gitignore` (leaves out `source/` and `.claude/`). Folder is now a git repository.
 - https://voilab.github.io is not available: the GitHub name "voilab" belongs to voilab.ch, an unrelated company.
 - `build.py`: empties `docs/` instead of deleting it, after OneDrive renamed it "docs 2" during a rebuild.
+
+- Trial, not published: grid photos (people, research cards) shown in full colour instead of greyscale-until-hover (`assets/css/style.css`; gentle zoom on hover kept). Waiting for Ignazio to decide.
+- Colour trial reverted at Ignazio's request: grid photos stay greyscale until hover.
+
+## 2026-12-04 (search visibility)
+
+- `build.py`: every page now has a description (profiles get one from their role, affiliations and first sentence), Open Graph and Twitter tags with an image, schema.org data (ResearchOrganization on home, Person on profiles, WebPage on research pages), `robots.txt`, `lastmod` dates in `sitemap.xml`, `noindex` on the 404 page, and slots for Google, Bing and Baidu verification codes. Videos use a local thumbnail from `assets/images/video/<id>.jpg` when one exists.
+- `site.json`: added `keywords`, `share_image`, `same_as` and `verification`. Ignazio's profile: `same_as` links to Edinburgh Research Explorer, unibo.it and LinkedIn. README: new "Search engines" section.
+- Fixed "honors" → "honours" (Zhang). Not yet published.

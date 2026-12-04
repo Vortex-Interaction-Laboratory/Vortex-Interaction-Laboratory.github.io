@@ -165,10 +165,14 @@ def video(vid, caption=""):
     cap = f"<figcaption>{inline(caption)}</figcaption>" if caption else ""
     title = re.search(r"\*\*(.+?)\*\*", caption)
     label = html.escape((title.group(1) if title else caption.replace("*", "")) or "video", quote=True)
+    # A local copy (assets/images/video/<id>.jpg) is used when present, so the
+    # thumbnail also shows where YouTube is blocked (e.g. mainland China).
+    local = f"/assets/images/video/{vid}.jpg"
+    thumb = link(local) if os.path.exists(os.path.join(ROOT, local.lstrip("/"))) else f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
     return (
         f'<figure class="video"><button class="yt" data-id="{vid}" '
         f'aria-label="Play video: {label}" '
-        f"style=\"background-image:url('https://i.ytimg.com/vi/{vid}/hqdefault.jpg')\">"
+        f"style=\"background-image:url('{thumb}')\">"
         f'<span class="yt-play" aria-hidden="true"></span></button>{cap}</figure>'
     )
 
@@ -310,6 +314,83 @@ def header_block(page):
     return f'<header class="page-head"><div class="wrap">{eyebrow}<h1>{html.escape(m["title"])}</h1>{lead}</div></header>'
 
 
+def plain(text):
+    """Markdown to plain text, for descriptions."""
+    text = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", text)
+    return re.sub(r"[*_`#>]|\{\{.*?\}\}|<[^>]+>", "", text).strip()
+
+
+def person_description(page):
+    m = page["meta"]
+    first = next((plain(par) for par in page["body"].split("\n\n") if plain(par)), "")
+    first = re.split(r"(?<!Prof)(?<!Dr)(?<!Mr)(?<!Ms)(?<!St)(?<=[a-z0-9)])\. (?=[A-Z])", first)[0].rstrip(".") + "." if first else ""
+    affil = ", ".join(a.strip() for a in m.get("affiliation", "").split(";") if a.strip())
+    if m.get("group", "").lower() == "group lead":
+        text = f'{m["title"]} leads VOILAb, the Vortex Interaction Laboratory'
+    else:
+        text = f'{m["title"]}, {m.get("role", "researcher")} in VOILAb, the Vortex Interaction Laboratory'
+    text += f" ({affil}). " if affil else ". "
+    return (text + first).strip()
+
+
+def absolute(path):
+    if path.startswith("http"):
+        return path
+    return SITE.get("site_url", "").rstrip("/") + link(path)
+
+
+def head_extra(page, title, description):
+    """Open Graph tags, site verification codes and schema.org data for search engines."""
+    m = page["meta"]
+    url = SITE.get("site_url", "").rstrip("/") + page["url"]
+    first_img = re.search(r"\{\{figure (\S+)|!\[[^\]]*\]\(([^)\s]+)", page["body"])
+    image = (m.get("photo") or m.get("image") or m.get("banner")
+             or (first_img and (first_img.group(1) or first_img.group(2)))
+             or SITE.get("share_image", ""))
+    esc = lambda v: html.escape(v, quote=True)
+    tags = [
+        f'<meta property="og:type" content="{"profile" if m.get("layout") == "person" else "website"}">',
+        f'<meta property="og:url" content="{esc(url)}">',
+        f'<meta property="og:site_name" content="{esc(SITE["title"])}">',
+        '<meta property="og:locale" content="en_GB">',
+        f'<meta name="twitter:card" content="{"summary" if m.get("photo") else "summary_large_image"}">',
+    ]
+    if image:
+        tags.append(f'<meta property="og:image" content="{esc(absolute(image))}">')
+    if page["url"] == "/404/":
+        tags.append('<meta name="robots" content="noindex">')
+    for name, code in SITE.get("verification", {}).items():
+        if code:
+            tags.append(f'<meta name="{esc(name)}" content="{esc(code)}">')
+
+    org = {"@type": "ResearchOrganization", "@id": SITE.get("site_url", "").rstrip("/") + "/#org",
+           "name": SITE["title"], "alternateName": "Vortex Interaction Laboratory",
+           "url": SITE.get("site_url", "").rstrip("/") + "/"}
+    data = None
+    if page["url"] == "/":
+        data = dict(org, description=SITE["description"],
+                    keywords=SITE.get("keywords", ""), sameAs=SITE.get("same_as", []),
+                    founder={"@type": "Person", "name": "Ignazio Maria Viola",
+                             "url": absolute("/people/ignazio-maria-viola/")})
+    elif m.get("layout") == "person":
+        name = re.sub(r"^(Professor|Prof\.|Dr) ", "", m["title"])
+        data = {"@type": "Person", "name": name, "url": url, "jobTitle": m.get("role", ""),
+                "memberOf": {"@type": "ResearchOrganization", "@id": org["@id"], "name": SITE["title"]},
+                "affiliation": [{"@type": "CollegeOrUniversity", "name": a.strip()}
+                                for a in m.get("affiliation", "").split(";") if a.strip()]}
+        if m.get("photo"):
+            data["image"] = absolute(m["photo"])
+        if m.get("same_as"):
+            data["sameAs"] = [u.strip() for u in m["same_as"].split(";") if u.strip()]
+    elif m.get("kind") in ("theme", "project") or page["url"] == "/research/":
+        data = {"@type": "WebPage", "name": m["title"], "url": url, "description": description,
+                "publisher": {"@id": org["@id"], "@type": "ResearchOrganization", "name": SITE["title"]}}
+    if data:
+        data = {"@context": "https://schema.org", **data}
+        tags.append('<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+    return "\n".join(tags)
+
+
 def render(page, pages, template):
     m = page["meta"]
     body = markdown(page["body"], {"pages": pages, "page": page})
@@ -325,8 +406,10 @@ def render(page, pages, template):
     else:
         main = f'<div class="wrap"><article class="prose">{body}</article></div>'
     title = m["title"] if page["url"] == "/" else f'{m["title"]} | {SITE["title"]}'
-    description = m.get("summary") or m.get("lead") or SITE["description"]
-    description = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", description)
+    description = m.get("summary") or m.get("lead")
+    if not description and m.get("layout") == "person":
+        description = person_description(page)
+    description = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", description or SITE["description"])
     values = {
         "title": html.escape(title),
         "description": html.escape(description, quote=True),
@@ -337,6 +420,7 @@ def render(page, pages, template):
         "body_class": "page-" + (m.get("layout") or "page") + " " + m.get("class", ""),
         "year": str(date.today().year),
         "canonical": SITE.get("site_url", "").rstrip("/") + page["url"],
+        "head_extra": head_extra(page, title, description),
     }
     out = template
     for key, value in values.items():
@@ -382,10 +466,14 @@ def build():
     open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(render(not_found, pages, template))
 
     site_url = SITE.get("site_url", "").rstrip("/")
-    urls = "".join(f"<url><loc>{site_url}{p['url']}</loc></url>" for p in pages)
+    urls = "".join(
+        f"<url><loc>{site_url}{p['url']}</loc><lastmod>"
+        f"{date.fromtimestamp(os.path.getmtime(os.path.join(CONTENT, p['src']))).isoformat()}</lastmod></url>"
+        for p in pages)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>'
     )
+    open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {site_url}/sitemap.xml\n")
     print(f"Built {len(pages)} pages into docs/")
 
 
