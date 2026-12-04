@@ -357,8 +357,15 @@ def build():
                     continue
                 pages.append({"src": rel, "url": url_for(rel), "meta": meta, "body": body})
 
-    if os.path.isdir(OUT):
-        shutil.rmtree(OUT)
+    # Empty docs/ but keep the folder itself: deleting and recreating it
+    # makes OneDrive rename it ("docs 2") as a sync conflict.
+    os.makedirs(OUT, exist_ok=True)
+    for name in os.listdir(OUT):
+        path = os.path.join(OUT, name)
+        if os.path.isdir(path) and not os.path.islink(path):
+            shutil.rmtree(path)
+        else:
+            os.remove(path)
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
     static = os.path.join(ROOT, "static")
     if os.path.isdir(static):

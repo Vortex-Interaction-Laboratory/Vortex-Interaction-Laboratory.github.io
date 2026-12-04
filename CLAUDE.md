@@ -36,9 +36,9 @@
   - Larger research images for banners, if wanted.
   - Any Bologna-based members or projects to add (Bologna contact details are in, from Ignazio's University of Bologna page).
   - The PhD advert "Aerodynamics of small flyers" closes on 16 December 2026: remove or update it on Join us after that date.
-  - Ignazio's University of Bologna page links to "Professor Viola's laboratory at the University of Edinburgh": update that link once the new site is live.
+  - Ignazio's University of Bologna page links to "Professor Viola's laboratory at the University of Edinburgh": update it to the new site; also consider pointing the old School page (eng.ed.ac.uk/voilab) to it.
   - LinkedIn: decide between no feed, hand-picked embedded posts, or a third-party feed widget.
   - University crests: left off (brand rules); add only if Ignazio confirms both universities allow it.
-  - GitHub: create an account or organisation (suggested name "voilab"); then set `site_url` in `site.json`, and `base_url` if the site is not at the root of its address. Claude pushes only with Ignazio's approval.
-  - Domain: start on the free github.io address; optional voilab.org (about £10–15 a year) or a University subdomain later.
-- **Git:** the folder is not a git repository yet.
+  - Domain: the site is on the free address https://vortex-interaction-laboratory.github.io/ ("voilab" on GitHub belongs to an unrelated company, voilab.ch). Optional later: voilab.org (about £10–15 a year), set up as a custom domain on the repository.
+- **Published (2026-12-04):** live at https://vortex-interaction-laboratory.github.io/, from the public repository Vortex-Interaction-Laboratory/Vortex-Interaction-Laboratory.github.io (VOILAb GitHub organisation, Ignazio is admin), served from `main` / `docs`. To update: `python3 build.py`, then `git add -A`, `git commit`, `git push`; the site refreshes within a minute or two. Claude pushes only with Ignazio's approval.
+- **Git:** the folder is a git repository (branch `main`, remote `origin`). `.gitignore` leaves out `source/` (the old site's copy stays local only) and `.claude/`. If OneDrive ever shows a "docs 2" folder, it is a sync conflict: rename it back to `docs`.

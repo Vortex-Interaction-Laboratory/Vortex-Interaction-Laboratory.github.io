@@ -24,3 +24,10 @@
 - Ignazio confirmed all members' affiliations as listed.
 - People: Prof. Viola's role shortened to "Professor" (card and profile header; full title stays in his bio).
 - Prof. Viola's profile: separate Edinburgh and Bologna labels, and both email addresses (ed.ac.uk and unibo.it). `email:` now accepts several addresses separated by `;`.
+
+## 2026-12-04 (publishing)
+
+- Published the site at https://vortex-interaction-laboratory.github.io/ from the new public repository Vortex-Interaction-Laboratory/Vortex-Interaction-Laboratory.github.io (GitHub Pages, `main` / `docs`). All 34 pages checked live.
+- `site.json`: `site_url` set to the new address. Added `.gitignore` (leaves out `source/` and `.claude/`). Folder is now a git repository.
+- https://voilab.github.io is not available: the GitHub name "voilab" belongs to voilab.ch, an unrelated company.
+- `build.py`: empties `docs/` instead of deleting it, after OneDrive renamed it "docs 2" during a rebuild.
