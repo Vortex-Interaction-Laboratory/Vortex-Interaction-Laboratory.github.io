@@ -47,3 +47,9 @@
 - Replaced the old address with the new site: unibo.it Highlights (title now "VOILAb: Vortex Interaction Laboratory, Prof. Viola's research group") and Research description (saved as draft, not published), Pure profile (link, Current Research Interests, Websites, PhD projects → /opportunities/; "Istagram" → "Instagram"), GitHub organisation README (also "COVID aerodynamics" → "Aerosol virus transmission").
 - Published the unibo.it Research description (IT and EN) with the new link and Ignazio's May 2026 wording; no old address left on the unibo.it profile.
 - Published the LinkedIn, ORCID and Google Scholar link updates.
+- Created the short link https://edin.ac/3Vx96tP → site (University URL shortener); custom edin.ac/voilab needs an email request to website.support@ed.ac.uk (drafted for Ignazio). Checked domains: voilab.eu, voilab.co.uk, voilab.uk free; voilab.org, voilab.net taken.
+- Dropped the edin.ac/voilab request at Ignazio's decision; no email sent.
+
+## 2026-12-04 (end of session)
+
+- Tidied the Current state section of CLAUDE.md (merged publishing, search and old-address notes; open items regrouped).
