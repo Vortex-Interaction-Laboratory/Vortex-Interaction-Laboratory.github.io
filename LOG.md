@@ -70,3 +70,7 @@
 - Research pages updated with 2024–2026 results: Morphing Blades (project ended 05/2025; passive pitch results, rubber blades, patents section, team), wind and tidal (tip cavitation), Dandidrone (results, team), aerodynamics, biomechanics (insects in updrafts), sail (Annual Review, canoe hulls), aerosol (BMJ Open protocol, sampler patent).
 - Removed leftovers from the old site: 13 profiles ended with the next person's name, and Publications ended with a stray "[". Fixed "Voilab"/"VOILab" typos.
 - People changes suggested by the CV left for Ignazio (see Current state). Not yet published.
+
+## 2026-12-08 (SPADS PhD advert)
+
+- Added the SPADS CDT PhD "Wind-dispersed sensing networks for defence and security" (Dr Anne Bernassau principal supervisor, with Prof. Viola; closes 31 Jan 2027) to Join us (`content/opportunities.md`). Published.

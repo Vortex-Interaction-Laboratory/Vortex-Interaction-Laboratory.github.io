@@ -41,7 +41,7 @@
   - People, per the CV of Dec 2026: add PhD student Pietro Cassottana (since 10/25; needs photo and bio); move to alumni Dr Sergejs Afanasjevs (ended 08/26) and visitors whose stays ended (Lugaresi 11/26; Ribaric, Goyal, Laalej if finished). Waiting on Ignazio.
   - Review the research text updated from the CV on 2026-12-08 (Morphing Blades, Dandidrone, all five themes), especially "working with Michelin" for the Nature 2026 rubber blades and the Dandidrone team list.
   - Sail benchmarks data files (IMViola-et-2014OE-Geo.igs, Viola-et-al-IJSCT2010.xlsx, two .igs geometries) had no links on the old site: supply them to host or link.
-  - The PhD advert "Aerodynamics of small flyers" closes on 16 December 2026: remove or update it on Join us after that date.
+  - PhD adverts on Join us: remove or update "Aerodynamics of small flyers" after it closes on 16 December 2026, and "Wind-dispersed sensing networks for defence and security" (SPADS CDT, with Dr Anne Bernassau) after 31 January 2027.
   - Any Bologna-based members or projects to add; larger research images for banners, if wanted.
   - LinkedIn: decide between no feed, hand-picked embedded posts, or a third-party feed widget.
   - University crests: left off (brand rules); add only if Ignazio confirms both universities allow it.
