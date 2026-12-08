@@ -17,6 +17,8 @@ Our research aims to understand the dynamics and the role of large fluid vortice
 
 We investigated when the formation of leading-edge vortices results in the breakdown of linear theories. In [Otomo et al, 2021](https://doi.org/10.1007/s00348-020-03095-2), co-authored with colleagues at EPFL and Glasgow, we provide a new criterion for the validity of Theodorsen's theory, which is a paradigm theory of unsteady aerodynamics. In [Smith et al, 2021](https://doi.org/10.1063/5.0045204), we investigate the vortex, known as the leading-edge separation bubble, that forms at the sharp edge of bluff bodies such as buildings and at the leading edge of sharp wings. Our work resulted in a new low-order model to predict the bubble length.
 
+More recently, we showed how porosity changes the wake of disks and plates, suppressing unsteadiness and giving rise to new flow regimes ([Huang et al, 2026](https://doi.org/10.1017/jfm.2026.11514); [Bose et al, 2025](https://doi.org/10.1007/s00162-025-00740-6)), and how transverse gusts generate circulation and slow the descent of free-falling plates ([Pandi et al, 2026](https://doi.org/10.1017/jfm.2026.11850)).
+
 {{video xiQLpYD9be4 "Particle image velocimetry of a large-amplitude pitching foil, measured at EPFL in 2019 by VOILAb PhD student Shūji Ōtomo."}}
 
 <div class="callout">

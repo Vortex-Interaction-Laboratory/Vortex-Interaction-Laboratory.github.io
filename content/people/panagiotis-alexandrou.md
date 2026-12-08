@@ -16,6 +16,3 @@ He holds a Master’s degree in Mechanical Engineering from the University of Ed
 His PhD research focuses on the effects of turbulence on the settling dynamics of discs using large-scale direct numerical simulations.
 
 His works aims to provide new insights on the aerodynamics of the dandelion seed and inform the design of dandidrones to maximise their time afloat when transported by a turbulent wind.
-
-
-Colin Kessler

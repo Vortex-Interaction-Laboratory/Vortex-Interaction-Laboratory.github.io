@@ -14,6 +14,3 @@ Sergejs completed his PhD in Mechanical Engineering at the University of Edinbur
 As a Research Associate, he developed innovative techniques in bespoke instrumentation, dynamic resistivity measurements, continuous carbon fibre-reinforced 3D printing, and metal 3D printing.
 
 He is currently a Research Associate in Aerosol Aerodynamics within VOILAb. In this role, he works with the Aerosol Infection Research group, focusing on designing, developing, and validating a novel exhaled aerosolised pathogen sampler for use in both community and hospital settings.
-
-
-Dr Zhehong Zhang

@@ -63,3 +63,10 @@
 - Published the link fixes; checked live.
 - Google Search Console: added https://vortex-interaction-laboratory.github.io/ (URL prefix) in Ignazio's signed-in account, put the HTML-tag code in `site.json`, published, verified, submitted `sitemap.xml`. Bing waits for Ignazio to sign in at bing.com/webmasters.
 - Bing Webmaster Tools: site added manually (import from Google declined, as it needs access to the Google account), `msvalidate.01` code in `site.json`, published, verified, sitemap submitted. Standing reminder removed from CLAUDE.md.
+
+## 2026-12-08 (content checked against CV)
+
+- Compared every page with the CV (Dec 2026). Publications: added Zhang et al. 2026 (Nature), Viola & Williamson 2027 (Annual Review, accepted) and Frankowski et al. 2026 (IMEJ, in press); corrected years/volumes of five entries. Fixed the duplicate DOI on the sail page (Souppez & Viola 2024 → Exp. Fluids).
+- Research pages updated with 2024–2026 results: Morphing Blades (project ended 05/2025; passive pitch results, rubber blades, patents section, team), wind and tidal (tip cavitation), Dandidrone (results, team), aerodynamics, biomechanics (insects in updrafts), sail (Annual Review, canoe hulls), aerosol (BMJ Open protocol, sampler patent).
+- Removed leftovers from the old site: 13 profiles ended with the next person's name, and Publications ended with a stray "[". Fixed "Voilab"/"VOILab" typos.
+- People changes suggested by the CV left for Ignazio (see Current state). Not yet published.

@@ -16,6 +16,3 @@ He received his Master's degree from Cranfield University, UK, in 2022, during w
 In addition, for his dissertation, he analysed turbulent reacting flows and evaluated the feasibility of a DNS/LES hybrid solvers for simulating turbulent flame kernels.
 
 He is currently undertaking a PhD at VOILAb working on ship hull hydrodynamics.
-
-
-Panagiotis Alexandrou

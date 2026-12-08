@@ -16,6 +16,3 @@ He won the Best Artistic Flow Visualization award of the AIAA Aviation 2022 conf
 Following his PhD, he did a postdoctoral stint at the University of Michigan, USA, studying the flow over hairy surfaces.
 
 In 2024, he joined VOILAb as a Research Associate in Fluid Mechanics to work on the Dandidrone project, focusing on the fluid-structure interaction and gust response of free-falling bodies. These studies aim at underpinning the design of flying sensors that are passively transported and distributed by the wind.
-
-
-Dr Aditya Potnis

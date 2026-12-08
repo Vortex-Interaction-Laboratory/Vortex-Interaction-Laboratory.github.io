@@ -14,6 +14,3 @@ Zhehong "Wilson" Zhang completed his Master of Engineering degree in Aeronautica
 He introduced innovative flow control strategies to enhance lift performance and mitigate post-stall effects. After completing his PhD, Wilson worked as a Fluid Dynamics Engineer at Dyson, where he expanded his expertise in engineering applications and built valuable industrial connections.
 
 In 2024, he joined VOILAb as a Research Associate, contributing to the Dandidrone and Morphing Blades projects, with a focus on advancing bioinspired and adaptive aerodynamic systems.
-
-
-Dr Hernán Barrio-Zhang

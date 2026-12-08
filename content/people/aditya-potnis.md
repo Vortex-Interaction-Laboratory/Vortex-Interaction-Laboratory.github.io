@@ -18,6 +18,3 @@ Before his PhD, Aditya worked as a Project Associate at the Indian Institute of 
 In July 2024, Aditya joined VOILAb as part of the ERC-funded Dandidrones project. His role involves experimentally investigating the flight dynamics of natural dandelions to inform the design of novel micro-flyers. 
 
 Outside of work, Aditya enjoys spending time outdoors, often hiking or engaging in wildlife photography.
-
-
-Dr Ahmet Gungor

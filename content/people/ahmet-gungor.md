@@ -16,6 +16,3 @@ In 2024, he successfully defended his doctoral thesis, which explored the hydrod
 After completing his doctorate, Ahmet joined VOILAB, where he expanded his research to examine the gust response of free-falling permeable bodies, addressing critical challenges in unsteady aerodynamics and fluid-structure interactions.
 
 His current research spans a diverse range of interdisciplinary topics, including hydrodynamics, numerical modeling, bio-inspired flows, and vortex instabilities.
-
-
-Dr Sergejs Afanasjevs

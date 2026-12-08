@@ -17,7 +17,9 @@ In some conditions, flow separation results in the generation of a turbulent she
 
 {{figure /assets/images/research/spinnaker-lev.jpg "Leading-edge vortex on an asymmetric spinnaker."}}
 
-Our recent research has focused on understanding the underlying force generation mechanisms of sails and on the force contribution of vortical flow structures in separated flow regions ([Arredondo-Galeana et al, 2023](https://doi.org/10.1017/flo.2023.1) and [Souppez and Viola, 2024](https://doi.org/10.1017/flo.2023.1)).
+Our recent research has focused on understanding the underlying force generation mechanisms of sails and on the force contribution of vortical flow structures in separated flow regions ([Arredondo-Galeana et al, 2023](https://doi.org/10.1017/flo.2023.1)), and on testing downwind sails in a water tunnel ([Souppez and Viola, 2024](https://doi.org/10.1007/s00348-023-03752-2)). With Prof. Charles Williamson at Cornell University, we have written an invited review, 'Yacht sail aerodynamics', accepted for publication in the Annual Review of Fluid Mechanics (2027).
+
+We also study the hydrodynamics of hulls. Towing tank tests on three slender models resembling Pacific canoe hulls showed that narrow, Vee-shaped hulls generate more side force and lower resistance at leeway than rounded hulls ([Flay et al, 2025](https://doi.org/10.5957/jst/2025.10.1.329)).
 
 <div class="callout">
 

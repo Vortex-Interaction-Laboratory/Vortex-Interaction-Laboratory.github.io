@@ -19,11 +19,13 @@ A major challenge for wind and tidal turbines is the large amplitude, unsteady l
 
 {{video viI6V_WCEIw "Detached eddy simulation of a tidal turbine (with Riccardo Broglia and Antonio Posa)."}}
 
-Inspired by the extraordinary abilities of birds to fly in turbulence, we are now developing morphing blades that can mitigate load fluctuations without compromising the mean load and, thus, the power harvested by wind and tidal turbines ([Pisetta et al, 2022](https://doi.org/10.1016/j.renene.2021.10.085)).
+Inspired by the extraordinary abilities of birds to fly in turbulence, we developed morphing blades that can mitigate load fluctuations without compromising the mean load and, thus, the power harvested by wind and tidal turbines ([Pisetta et al, 2022](https://doi.org/10.1016/j.renene.2021.10.085)).
 
-VOILAb is currently leading the £1M project Morphing Blades, funded by the UK Engineering and Physical Sciences Research Council, to demonstrate at model scale a novel technology to reduce unsteady loading for wind and tidal turbines, improving resilience and reliability, and decreasing the levelised cost of energy of these two critical renewable energy sectors.
+From 2021 to 2025, VOILAb led the £1.1M project Morphing Blades, funded by the UK Engineering and Physical Sciences Research Council, which demonstrated at model scale two technologies to reduce the unsteady loads on wind and tidal turbines: passively pitching blades and blades with a flexible trailing edge.
 
-We have demonstrated this technology on a 1.2-m turbine ([Gambuzza et al, 2023](https://doi.org/10.1016/j.renene.2023.01.051)); we patented two morphing blade designs (PCT/GB2024/050216 and [PCT/GB2024/050899](https://edin.ac/48QENPC)); and we are now developing increasingly reliable and efficient morphing blades for the wind and tidal energy sectors.
+Passively pitching blades mitigated the load fluctuations due to turbulence and shear on a 1.2-m-diameter turbine ([Gambuzza et al, 2023](https://doi.org/10.1016/j.renene.2023.01.051)), and kept the thrust approximately constant with increasing flow speed ([Gambuzza et al, 2025](https://doi.org/10.1016/j.renene.2024.121921)). Flexible rubber blades harvested the same energy over simulated tidal cycles as rigid blades with active pitch control, while mitigating the high-frequency load fluctuations by up to one-third ([Zhang et al, 2026, Nature](https://doi.org/10.1038/s41586-026-11278-w)). We patented both designs ([PCT/GB2024/050216](https://patents.google.com/patent/WO2024157031A1/en) and [PCT/GB2024/050899](https://edin.ac/48QENPC)), which have since been developed further by Michelin and by Proteus Marine Renewables.
+
+The blade tips of tidal turbines experience the highest flow speed and, therefore, the highest risk of cavitation in the low-pressure core of the tip vortices. We showed that a permeable tip, achieved through a series of grooves along the tip chord, weakens the tip vortex and increases the minimum pressure coefficient in its core by up to 27% at a tip speed ratio of six ([Liu et al, 2026](https://doi.org/10.1016/j.renene.2025.124391); [Liu et al, 2026](https://doi.org/10.36688/imej.9.65-71)).
 
 <div class="callout">
 

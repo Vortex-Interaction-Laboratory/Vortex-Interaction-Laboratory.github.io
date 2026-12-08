@@ -16,8 +16,6 @@ He graduated at the top of his class with an engineering degree in Mechanical En
 
 As part of his PhD, Yassir has undertaken research visits to the PMMH Laboratory and collaborated with the Muséum national d’Histoire naturelle in Paris to develop three-dimensional reconstructions of taxidermy specimens of gliding mammals.
 
-He has also visited VOILab, where he collaborated with Dr Ahmet Gungor on CFD simulations aimed at understanding the aerodynamic principles underlying the gliding flight of these species.
+He has also visited VOILAb, where he collaborated with Dr Ahmet Gungor on CFD simulations aimed at understanding the aerodynamic principles underlying the gliding flight of these species.
 
 His research aims to translate the flight mechanisms of gliding mammals into innovative, energy-efficient, and deployable aerial-vehicle concepts.
-
-Marco Lugaresi

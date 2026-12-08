@@ -27,4 +27,4 @@ In [Bandiera et al (2020)](https://doi.org/10.1098/rsos.201663), we study the ef
 
 {{video ITkbeH6hGoI "A short video on the research undertaken by VOILAb in the first few months of the COVID pandemic in 2020."}}
 
-We now work with the Aerosol Infection Research group on a novel exhaled aerosolised pathogen sampler for use in both community and hospital settings, and on NESSIE, a medical device that applies aerosol physics to capture and quantify viral infectivity. See the profiles of [Dr Sergejs Afanasjevs](/people/sergejs-afanasjevs/) and [Dr Hernán Barrio-Zhang](/people/hernan-barrio-zhang/).
+We now work with the Aerosol Infection Research group on a novel exhaled respiratory fluid sampler for use in both community and hospital settings, which is the subject of a UK patent application, and on NESSIE, a medical device that applies aerosol physics to capture and quantify viral infectivity (see the profile of [Dr Hernán Barrio-Zhang](/people/hernan-barrio-zhang/)). We also contribute to a systematic review of the global prevalence of hospital-acquired COVID-19 ([Ribaric et al, 2026](https://doi.org/10.1136/bmjopen-2025-113205)).

@@ -18,6 +18,3 @@ For his dissertation he studied the effects of changing tidal turbine blade geom
 The results aimed to indicate the degree of twist changes that the blade would have to assume to maximise torque production at different turbine rotations and stream-flow speeds. 
 
 Kuba has subsequently joined VOILAb to work on the Morphing Blades project.
-
-
-Doudou Huang

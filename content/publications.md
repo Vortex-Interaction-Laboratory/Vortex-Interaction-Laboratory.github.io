@@ -16,13 +16,13 @@ layout: publications
 - Pandi, J.S.S., Gungor, A., Bose, C., Attili, A. and Viola, I.M., 2026, ‘Effect of transverse gust on free-falling plates.' Journal of Fluid Mechanics, 1040, p.A23. [10.1017/jfm.2026.11850](https://doi.org/10.1017/jfm.2026.11850)
 - Huang, D., Bose, C., Attili, A. and Viola, I.M., 2026, ‘Wake dynamics of permeable disks across the transition from steady to chaotic flow.' Journal of Fluid Mechanics, 1035, p.A15. [10.1017/jfm.2026.11514](https://doi.org/10.1017/jfm.2026.11514)
 - Viola, I.M., Potnis, A., Bhattacharyya, S., Williams, E.J., Halley, D., and Murphy, D., 2025, ‘An accelerating wind tunnel for testing untethered bodies in transverse gusts.' Experiments in Fluids, vol. 66(11), pp.1-18. [10.1007/s00348-025-04135-5](https://doi.org/10.1007/s00348-025-04135-5)
-- Bose, C, Bruce, C & Viola IM, 2025, ‘Porous plates at incidence.’ Theoretical and Computational Fluid Dynamics, vol. 39, no. 2. [10.1007/s00162-025-00740-6](https://doi.org/10.1007/s00162-025-00740-6)
+- Bose, C, Bruce, C & Viola IM, 2025, ‘Porous plates at incidence.’ Theoretical and Computational Fluid Dynamics, vol. 39, no. 19. [10.1007/s00162-025-00740-6](https://doi.org/10.1007/s00162-025-00740-6)
 - Liu, Y, Broglia, R, Young, AM, McCarthy, ED & Viola IM, 2024, ‘Unsteady Load Mitigation through Passive Pitch,’ Journal of Fluids and Structures, vol. 131, no. 104216. [10.1016/j.jfluidstructs.2024.104216](https://doi.org/10.1016/j.jfluidstructs.2024.104216)
 - Ōtomo, S, Gambuzza, S, Liu, Y, Young, AM, Broglia, R, McCarthy, ED & Viola, IM, 2024, ‘A General Framework for the design of efficient passive pitch systems,’ Physics of Fluids, vol. 36, no. 6. [10.1063/5.0212626](https://doi.org/10.1063/5.0212626)
 - Souppez, J-BRG & Viola, IM, 2022, ‘High-blockage corrections for circular arcs at transitional Reynolds numbers,’ Journal of Wind Engineering & Industrial Aerodynamics, vol. 229, no. 105139. [10.1016/j.jweia.2022.105139](https://doi.org/10.1016/j.jweia.2022.105139)
 - Souppez, JB, Bot, P & Viola, IM, 2022 ‘Turbulent Flow Around Circular Arcs’, Physics of Fluids, vol. 34, no. 1. [10.1063/5.0075875](https://doi.org/10.1063/5.0075875)
 - Viola, IM, Arredondo-Galeana, A & Pisetta, G, 2021, ‘The Force Generation Mechanism of Lifting Surfaces with Flow Separation’, Ocean Engineering, vol. 239, 109749. [10.1016/j.oceaneng.2021.109749](https://doi.org/10.1016/j.oceaneng.2021.109749)
-- Bird, H, Ramesh, KK, Ōtomo, S, & Viola, IM, 2021, ‘Usefulness of inviscid linear unsteady lifting-line theory for viscous large-amplitude problems’, AIAA Journal, pp. 12. [arc.aiaa.org/doi/10.2514/1.J060808](https://arc.aiaa.org/doi/10.2514/1.J060808)
+- Bird, H, Ramesh, KK, Ōtomo, S, & Viola, IM, 2022, ‘Usefulness of inviscid linear unsteady lifting-line theory for viscous large-amplitude problems’, AIAA Journal, vol. 60, no. 2, pp. 598–609. [arc.aiaa.org/doi/10.2514/1.J060808](https://arc.aiaa.org/doi/10.2514/1.J060808)
 - Arredondo-Galeana, A, Young, AM, Smyth, ASM & Viola, IM, 2021, ‘Unsteady load mitigation through a passive trailing-edge flap,’ Journal of Fluids and Structures, vol. 106, no. 103352. [10.1016/j.jfluidstructs.2021.103352](https://doi.org/10.1016/j.jfluidstructs.2021.103352)
 - Smith, AJ, Pisetta, G & Viola IM, 2021, ‘The Scales of the Leading-Edge Separation Bubble,’ Physics of Fluids, vol. 33, no. 4, 045101. [10.1063/5.0045204](https://doi.org/10.1063/5.0045204)
 - Ōtomo, S, Mulleners, K, Ramesh, K & Viola, IM, 2021. ‘Unsteady lift on a high-amplitude pitching aerofoil’, Experiments in Fluids, vol. 62, no. 6, pp. 18. [10.1007/s00348-020-03095-2](https://doi.org/10.1007/s00348-020-03095-2)
@@ -61,7 +61,8 @@ layout: publications
 
 ## Sail Aerodynamics
 
-- Souppez, JB & Viola, IM, 2023, ‘Water Tunnel Testing of Downwind Yacht Sails,’ Experiments in Fluids, vol. 65, no. 65, pp. 19. [10.1007/s00348-023-03752-2](https://doi.org/10.1007/s00348-023-03752-2)
+- Viola, IM & Williamson, CHK, 2027, ‘Yacht sail aerodynamics,’ Annual Review of Fluid Mechanics, accepted.
+- Souppez, JB & Viola, IM, 2024, ‘Water Tunnel Testing of Downwind Yacht Sails,’ Experiments in Fluids, vol. 65, no. 2, 15. [10.1007/s00348-023-03752-2](https://doi.org/10.1007/s00348-023-03752-2)
 - Arredondo-Galeana, A, Babinsky, H & Viola, IM, 2023, ‘Vortex flows of downwind sails,’ Flow, vol. 3, no. E8. [10.1017/flo.2023.1](https://doi.org/10.1017/flo.2023.1)
 - Souppez, J-BRG, Arredondo-Galeana, A & Viola, IM, 2019. 'Recent advances in numerical and experimental downwind sail aerodynamics', Journal of Sailing Technology, vol. 4, no. 1, pp. 45-65. [10.5957/jst.2019.4.1.45](https://doi.org/10.5957/jst.2019.4.1.45)
 - Arredondo-Galeana, A & Viola, IM, 2018, ‘The leading-edge vortex of yacht sails’, Ocean Engineering (invited), vol 159, pp. 552-562. [10.1016/j.oceaneng.2018.02.029](https://doi.org/10.1016/j.oceaneng.2018.02.029)
@@ -87,11 +88,13 @@ layout: publications
 
 ## Wind and Tidal Energy
 
+- Zhang, Z, Tan, J, Neba, EC, Morival, S, Frankowski, K, Daval, B & Viola, IM, 2026, ‘Flexible rubber blades for tidal turbines,’ Nature, vol. 659, no. 8141, pp. 666–670. [10.1038/s41586-026-11278-w](https://doi.org/10.1038/s41586-026-11278-w)
+- Frankowski, K, Sunil, P, O’Sullivan, MN, Young, AM, Broglia, R, McCarthy, ED & Viola, IM, 2026, ‘Passively pitching blades for tidal turbines: design and modelling,’ International Marine Energy Journal, in press.
 - Ōtomo, S., Young, A.M., McCarthy, E.D. and Viola, I.M., 2025, ‘Scaling unsteady load alleviation in airfoils with flexible trailing-edges,' Physical Review Fluids, 10(11), p.114102. [10.1103/6t5l-spq1](https://doi.org/10.1103/6t5l-spq1)
-- Sunil, P., Frankowski, K., Young, A.M., O’Sullivan, M., McCarthy, E.D., Broglia, R. and Viola, I.M., 2025, ‘Role of preload in determining the performance enhancement of tidal turbines by passive pitch,' Renewable Energy, p.124698. [10.1016/j.renene.2025.124698](https://doi.org/10.1016/j.renene.2025.124698)
+- Sunil, P., Frankowski, K., Young, A.M., O’Sullivan, M., McCarthy, E.D., Broglia, R. and Viola, I.M., 2026, ‘Role of preload in determining the performance enhancement of tidal turbines by passive pitch,' Renewable Energy, p.124698. [10.1016/j.renene.2025.124698](https://doi.org/10.1016/j.renene.2025.124698)
 - Tan, J., Ōtomo, S., Viola, I.M. and Liu, Y., 2025, ‘Passive control of wing-tip vortices through a grooved-tip design,' Experiments in Fluids, vol. 66(11), pp.1-19. [10.1007/s00348-025-04128-4](https://doi.org/10.1007/s00348-025-04128-4)
 - Martínez-Muriel, C., Viola, I.M., Garcia-Villalba, M. and Flores, O., 2025, ‘Mitigating unsteady loads at low Reynolds numbers using a passive trailing-edge flap,' Journal of Fluids and Structures, 138, p.104392. [10.1016/j.jfluidstructs.2025.104392](https://doi.org/10.1016/j.jfluidstructs.2025.104392)
-- Liu, Y., Tan, J., Willden, R.H., Tucker, P.G. and Viola, I.M., 2025, ‘Controlling tip vortices and cavitation through tip permeability for tidal turbines,' Renewable Energy, p.124391. [10.1016/j.renene.2025.124391](https://doi.org/10.1016/j.renene.2025.124391)
+- Liu, Y., Tan, J., Willden, R.H., Tucker, P.G. and Viola, I.M., 2026, ‘Controlling tip vortices and cavitation through tip permeability for tidal turbines,' Renewable Energy, p.124391. [10.1016/j.renene.2025.124391](https://doi.org/10.1016/j.renene.2025.124391)
 - Gambuzza, S, Sunil, P, Felli, M, Young, AM, Broglia, R, McCarthy, ED & Viola IM, 2025, ‘Power and thrust control by passive pitch for tidal turbines,' Renewable Energy, vol. 239, no. 121921. [10.1016/j.renene.2024.121921](https://doi.org/10.1016/j.renene.2024.121921)
 - Liu, Y, Broglia, R, Young, AM, McCarthy, ED & Viola IM, 2024, ‘Unsteady Load Mitigation through Passive Pitch,’ Journal of Fluids and Structures, vol. 131, no. 104216. [10.1016/j.jfluidstructs.2024.104216](https://doi.org/10.1016/j.jfluidstructs.2024.104216)
 - Ōtomo, S, Gambuzza, S, Liu, Y, Young, AM, Broglia, R, McCarthy, ED & Viola, IM, 2024, ‘A General Framework for the design of efficient passive pitch systems,’ Physics of Fluids, vol. 36, no. 6. [10.1063/5.0212626](https://doi.org/10.1063/5.0212626)
@@ -118,4 +121,3 @@ layout: publications
 ## Windships
 
 - Viola, IM, Sacher, M, Xu, J & Wang, F, 2015, ‘A numerical method for the design of ships with wind-assisted propulsion’, Ocean Engineering, vol 105, pp. 33–42. [10.1016/j.oceaneng.2015.06.009](https://doi.org/10.1016/j.oceaneng.2015.06.009)
-- [

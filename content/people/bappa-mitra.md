@@ -16,6 +16,3 @@ In 2019, he completed his MSc in Smart Systems Integration - an Erasmus+ Joint I
 Between 2015 and 2017, he worked as Application Developer at BNY Mellon Technology, India.
 
 He joined VOILAb as a PhD student in 2022, where his research focuses on manufacturing of miniatuarised drones inspired from the diaspore of the dandelion.
-
-
-Mridu Sai Charan Aerukalava Seshasayee
