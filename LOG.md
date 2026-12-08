@@ -62,3 +62,4 @@
 - Remaining 403/999 answers are publisher and LinkedIn bot checks; spot-checked in a browser, they work.
 - Published the link fixes; checked live.
 - Google Search Console: added https://vortex-interaction-laboratory.github.io/ (URL prefix) in Ignazio's signed-in account, put the HTML-tag code in `site.json`, published, verified, submitted `sitemap.xml`. Bing waits for Ignazio to sign in at bing.com/webmasters.
+- Bing Webmaster Tools: site added manually (import from Google declined, as it needs access to the Google account), `msvalidate.01` code in `site.json`, published, verified, sitemap submitted. Standing reminder removed from CLAUDE.md.
