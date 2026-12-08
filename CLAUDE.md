@@ -39,10 +39,12 @@
   - Optional: ask members to update their own sites (ckessler2.github.io, shuji123.github.io, chandanbose.github.io); ask the School web team for 301 redirects from voilab.eng.ed.ac.uk and eng.ed.ac.uk/voilab (now behind a login).
   - Review the text and design on the live site.
   - Check two statements kept from the old site: "Wind energy already contributes to more than 50% of the worldwide electrical generation" (wind and tidal page) and the duplicate DOI for Arredondo-Galeana 2023 / Souppez and Viola 2024 (sail page).
+  - Patent PCT/GB2024/050216 (passive pitch, wind and tidal page) is unlinked since 2026-12-08: its Edinburgh Innovations page was removed. Supply a public page (e.g. its WIPO publication) to link it again.
   - Sail benchmarks data files (IMViola-et-2014OE-Geo.igs, Viola-et-al-IJSCT2010.xlsx, two .igs geometries) had no links on the old site: supply them to host or link.
   - The PhD advert "Aerodynamics of small flyers" closes on 16 December 2026: remove or update it on Join us after that date.
   - Any Bologna-based members or projects to add; larger research images for banners, if wanted.
   - LinkedIn: decide between no feed, hand-picked embedded posts, or a third-party feed widget.
   - University crests: left off (brand rules); add only if Ignazio confirms both universities allow it.
   - Short address: edin.ac/voilab dropped (it implies University endorsement; an unused edin.ac/3Vx96tP still points to the site). If wanted later, an own domain: voilab.eu, voilab.co.uk and voilab.uk were free on 2026-12-04; voilab.org and voilab.net are taken.
+- **Links checked (2026-12-08):** all internal links work; external links checked with a script (in the session scratchpad, not kept). Publisher DOIs often answer 403 to scripts (anti-bot) but open in a browser; LinkedIn shows a sign-in wall to visitors who are not logged in.
 - **Git:** the folder is a git repository (branch `main`, remote `origin`). `.gitignore` leaves out `source/` and `.claude/`. OneDrive can rename folders in `docs/` (e.g. "people 2") as a sync conflict: rename them back before committing; `build.py` now overwrites in place and refuses to run while renamed folders exist.

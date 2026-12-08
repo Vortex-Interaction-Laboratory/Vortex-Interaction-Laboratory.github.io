@@ -23,7 +23,7 @@ Inspired by the extraordinary abilities of birds to fly in turbulence, we are no
 
 VOILAb is currently leading the £1M project Morphing Blades, funded by the UK Engineering and Physical Sciences Research Council, to demonstrate at model scale a novel technology to reduce unsteady loading for wind and tidal turbines, improving resilience and reliability, and decreasing the levelised cost of energy of these two critical renewable energy sectors.
 
-We have demonstrated this technology on a 1.2-m turbine ([Gambuzza et al, 2023](https://doi.org/10.1016/j.renene.2023.01.051)); we patented two morphing blade designs ([PCT/GB2024/050216](https://edin.ac/3Dew24k) and [PCT/GB2024/050899](https://edin.ac/48QENPC)); and we are now developing increasingly reliable and efficient morphing blades for the wind and tidal energy sectors.
+We have demonstrated this technology on a 1.2-m turbine ([Gambuzza et al, 2023](https://doi.org/10.1016/j.renene.2023.01.051)); we patented two morphing blade designs (PCT/GB2024/050216 and [PCT/GB2024/050899](https://edin.ac/48QENPC)); and we are now developing increasingly reliable and efficient morphing blades for the wind and tidal energy sectors.
 
 <div class="callout">
 

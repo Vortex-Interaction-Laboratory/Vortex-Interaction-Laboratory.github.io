@@ -10,7 +10,7 @@ summary: Demonstrating, at model scale, a novel technology to reduce unsteady lo
 lead: New-Concept Tidal (and Wind) Turbine Blades for Unsteady Load Mitigation.
 ---
 
-This project is funded by the Engineering and Physical Sciences Research Council through the grant [EP/V009443/1](https://gow.epsrc.ukri.org/NGBOViewGrant.aspx?GrantRef=EP/V009443/1).
+This project is funded by the Engineering and Physical Sciences Research Council through the grant [EP/V009443/1](https://gtr.ukri.org/projects?ref=EP%2FV009443%2F1).
 
 The project "Morphing Blades: New-Concept Tidal (and Wind) Turbine Blades for Unsteady Load Mitigation" aims to demonstrate, at model scale, a novel technology to reduce unsteady loading for tidal and wind turbines, improving resilience and reliability and decreasing the levelised cost of energy. Within this project we have first demonstrated a new morphing technology based on a passively pitching rigid blade for tidal turbines. We now focus on providing further evidence on the effectiveness of this morphing technology, as well as demonstrating a new morphing concept based on a fixed-pitch blade with a flexible trailing edge. Furthermore, we aim to demonstrate these two concepts for both wind and tidal energy.
 

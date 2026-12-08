@@ -78,7 +78,8 @@ def inline(text):
         attrs = ' rel="noopener"' if ext else ""
         return f'<a href="{link(url)}"{attrs}>{label}</a>'
 
-    text = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", a, text)
+    # The address may contain one level of brackets, e.g. old Pure links "...(uuid).html".
+    text = re.sub(r"\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)", a, text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", text)
     return text
