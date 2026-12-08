@@ -60,3 +60,5 @@
 - `build.py`: Markdown links whose address contains brackets (old Pure links "...(uuid).html") were cut short; now parsed correctly. Fixes the 8 Research Explorer links on the sail benchmarks page.
 - Aerodynamics: dead School news link for the ERC grant replaced with the CORDIS project page. Morphing blades: retired EPSRC Grants on the Web link replaced with UKRI Gateway to Research. Wind and tidal: PCT/GB2024/050216 unlinked (Edinburgh Innovations page removed).
 - Remaining 403/999 answers are publisher and LinkedIn bot checks; spot-checked in a browser, they work.
+- Published the link fixes; checked live.
+- Google Search Console: added https://vortex-interaction-laboratory.github.io/ (URL prefix) in Ignazio's signed-in account, put the HTML-tag code in `site.json`, published, verified, submitted `sitemap.xml`. Bing waits for Ignazio to sign in at bing.com/webmasters.
