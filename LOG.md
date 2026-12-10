@@ -89,3 +89,4 @@
 - Added the BBC World Service interview of 8 Dec 2026 on the Nature rubber-blades paper to Media (new Interviews section; 7-min, 3.4-MB mp3 in `assets/audio/`). Added an `{{audio}}` component to `build.py` and its style to `style.css`; Media now has Interviews, Videos and Images headings. Published.
 - Ignazio: publish requested changes without asking each time (CLAUDE.md updated).
 - Ignazio: after every publish, check the live text and links of the changed pages (CLAUDE.md updated). Media checked live: caption correct, 19 links fine apart from the known anti-bot answers (LinkedIn, Research Explorer).
+- Corrected the interview caption: the interviewee is Dr Zhehong "Wilson" Zhang (first author), not Prof. Viola. Published.

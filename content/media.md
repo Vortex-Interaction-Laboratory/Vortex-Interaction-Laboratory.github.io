@@ -7,7 +7,7 @@ lead: A collection of interviews, images and videos of our work, aimed at inspir
 
 ## Interviews
 
-{{audio /assets/audio/bbc-world-service-2026-12-08.mp3 "**BBC World Service: flexible rubber blades for tidal turbines** Prof. Viola is interviewed about our paper with Michelin, [Flexible rubber blades for tidal turbines](https://doi.org/10.1038/s41586-026-11278-w), published in Nature in November 2026. Broadcast on 8 December 2026; 7 minutes."}}
+{{audio /assets/audio/bbc-world-service-2026-12-08.mp3 "**BBC World Service: flexible rubber blades for tidal turbines** Research Associate [Dr Zhehong “Wilson” Zhang](/people/zhehong-zhang/), first author, is interviewed about our paper with Michelin, [Flexible rubber blades for tidal turbines](https://doi.org/10.1038/s41586-026-11278-w), published in Nature in November 2026. Broadcast on 8 December 2026; 7 minutes."}}
 
 ## Videos
 
