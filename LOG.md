@@ -83,3 +83,8 @@
 
 - Added Pietro Cassottana's supervisors (Prof. Viola, Prof. Alessandro Talamelli, Dr Guglielmo Minelli) to his profile. Published.
 - Moved Dr Sergejs Afanasjevs and the four visiting researchers (Goyal, Ribaric, Laalej, Lugaresi) to Alumni; removed their profiles and photos and the Visiting researchers section of People. Published.
+
+## 2026-12-10 (BBC interview on Media)
+
+- Added the BBC World Service interview of 8 Dec 2026 on the Nature rubber-blades paper to Media (new Interviews section; 7-min, 3.4-MB mp3 in `assets/audio/`). Added an `{{audio}}` component to `build.py` and its style to `style.css`; Media now has Interviews, Videos and Images headings. Published.
+- Ignazio: publish requested changes without asking each time (CLAUDE.md updated).

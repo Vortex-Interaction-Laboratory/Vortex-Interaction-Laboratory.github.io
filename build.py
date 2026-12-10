@@ -184,6 +184,11 @@ def figure(src, caption=""):
     return f'<figure class="figure"><img src="{link(src)}" alt="{alt}" loading="lazy">{cap}</figure>'
 
 
+def audio(src, caption=""):
+    cap = f"<figcaption>{inline(caption)}</figcaption>" if caption else ""
+    return f'<figure class="audio"><audio controls preload="none" src="{link(src)}"></audio>{cap}</figure>'
+
+
 def card(page, cls="card"):
     m = page["meta"]
     img = m.get("image", "")
@@ -215,6 +220,8 @@ def component(text, ctx):
         return video(*args)
     if name == "figure":
         return figure(*args)
+    if name == "audio":  # {{audio /assets/audio/file.mp3 "caption"}}
+        return audio(*args)
     if name == "videos":  # a grid of videos: {{videos ID "caption" ID "caption" ...}}
         pairs = zip(args[0::2], args[1::2])
         return '<div class="video-grid">' + "".join(video(v, c) for v, c in pairs) + "</div>"
