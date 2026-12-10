@@ -7,6 +7,11 @@ lead: Researchers who have been part of VOILAb.
 
 <div class="alumni-list">
 
+- Dr Sergejs Afanasjevs, Research Associate, 2024-2026
+- Marco Lugaresi, Visiting PhD student, 2026
+- Dr Anushka Goyal, Visiting researcher, 2026
+- Mohamed Yassir Laalej, Visiting PhD student, 2026
+- Noach Leon Ribaric, Visiting PhD student, 2025-2026
 - Dr Jawahar Samuthira Pandi, Research Associate, 2023-2025
 - Noé Daval, Visiting Student, 2025
 - Dr Junchen Tan, Research Associate, 2024-2025

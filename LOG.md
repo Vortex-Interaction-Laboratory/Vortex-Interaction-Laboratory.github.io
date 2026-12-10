@@ -78,3 +78,8 @@
 ## 2026-12-10 (Pietro Cassottana added)
 
 - Added PhD student Pietro Cassottana (University of Bologna, since November 2025) after Colin Kessler: profile `content/people/pietro-cassottana.md` with the bio Ignazio supplied, edited; photo cropped to 3:4. Visitors moved down one place (order 15–18). Email added. Published.
+
+## 2026-12-10 (Pietro supervisors)
+
+- Added Pietro Cassottana's supervisors (Prof. Viola, Prof. Alessandro Talamelli, Dr Guglielmo Minelli) to his profile. Published.
+- Moved Dr Sergejs Afanasjevs and the four visiting researchers (Goyal, Ribaric, Laalej, Lugaresi) to Alumni; removed their profiles and photos and the Visiting researchers section of People. Published.
