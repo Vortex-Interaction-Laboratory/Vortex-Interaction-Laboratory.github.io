@@ -4,7 +4,7 @@ layout: person
 group: Visiting researchers
 role: Visiting researcher
 affiliation: University of Genoa
-order: 17
+order: 18
 photo: /assets/images/people/marco-lugaresi.jpg
 ---
 

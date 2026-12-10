@@ -74,3 +74,7 @@
 ## 2026-12-08 (SPADS PhD advert)
 
 - Added the SPADS CDT PhD "Wind-dispersed sensing networks for defence and security" (Dr Anne Bernassau principal supervisor, with Prof. Viola; closes 31 Jan 2027) to Join us (`content/opportunities.md`). Published.
+
+## 2026-12-10 (Pietro Cassottana added)
+
+- Added PhD student Pietro Cassottana (University of Bologna, since November 2025) after Colin Kessler: profile `content/people/pietro-cassottana.md` with the bio Ignazio supplied, edited; photo cropped to 3:4. Visitors moved down one place (order 15–18). Email added. Published.

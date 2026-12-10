@@ -4,7 +4,7 @@ layout: person
 group: Visiting researchers
 role: Visiting researcher
 affiliation: ENSAM Casablanca
-order: 16
+order: 17
 photo: /assets/images/people/mohamed-yassir-laalej.jpg
 ---
 

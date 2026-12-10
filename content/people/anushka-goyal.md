@@ -4,7 +4,7 @@ layout: person
 group: Visiting researchers
 role: Visiting researcher
 affiliation: Queen Mary University of London
-order: 14
+order: 15
 photo: /assets/images/people/anushka-goyal.jpg
 ---
 
